@@ -13,6 +13,11 @@ Notable vars
 * 	network_tag	- human-readable network address, can be set by user. Networks enforce uniqueness, will change it if there's clash.
 * 	connection_type - affects signal strength (wired, wireless, strong wireless etc)
 
+### Network range
+Network has limited range, originating from routers.
+With default values, long-range network cards (like installed by default on routers) will cover 100x100 area centered on device. Default relays cover 50x50.
+Network only covers one zlevel, need relays to extend to other connected zlevels.
+
 ### Special network devices
 There are some subtypes of network devices implementing special behavior for the network
 
@@ -23,6 +28,10 @@ They also broadcast the network in range, devices won't connect to it if outside
 #### Mainframes
 Mainframes expose storage to the network, and networks use them according to roles set on the mainframe. For example software download program would only get files listed from mainframes with 'software repo' role enabled.
 
+#### Relays
+
+These are needed to extend networks to other connected zlevels, and to extend its range on same zlevel.
+
 ## Networks
 Networks are where the magic happens.
 They hold the devices and expose a lot of helper procs for various program stuff, like getting certain files from certain roles mainframes.
@@ -30,7 +39,7 @@ Devices must have matching network_id and passkey when trying to connect, and af
 
 ## How do I map all this crap?
 Well, you're in luck because it's geared for ad-hoc setup.
-Easiest way is to just put a router and a mainframe (with all roles set) on your map. Router will create a random network and mainframe will join it. All mapped network devices (like computers) in range will connect to it too.
-If you want network to be called something specific, you can set initial_network_id on mainframe and router machines. Client devices have no way of pre-setting that and will only connect to what's nearby.
+Easiest way is to just put a router and a mainframe (with all roles set) on your map. Router will create a random network and mainframe will join it. All mapped network devices (like computers) in range will connect to it too. Slap relays on each connected zlevels, ~25 tiles apart.
+If you want network to be called something specific, you can set initial_network_id on mainframe, relays and router machines. Client devices have no way of pre-setting that and will only connect to what's nearby.
 
 Since there's no cybersecurity in place, you should use a separate mainframe for fileservers, since people can rename/delete files there and they might delete important things like software or crew records.
