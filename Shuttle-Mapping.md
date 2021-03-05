@@ -78,7 +78,7 @@ You may use the subtype `/obj/effect/shuttle_landmark/automatic` instead, which 
 
 ## Shuttles within shuttles
 
-If you wish for a shuttle to be contained within a larger shuttle, and for them to move together when the larger one moves, this is supported, though the smaller shuttle may only have one larger shuttle to which it can be attached like that. On the smaller shuttle datum, set `mothershuttle = "big_shuttle_name`. There are now two cases:
+If you wish for a shuttle to be contained within a larger shuttle, and for them to move together when the larger one moves, this is supported, though the smaller shuttle may only have one larger shuttle to which it can be attached like that. On the smaller shuttle datum, set `mothershuttle = "big_shuttle_name"`. There are now two cases:
 * If you map the smaller shuttle inside the bigger one initially, have `shuttle_area` on the bigger one contain all the areas in both the smaller and bigger one. No other setup is needed.
 * If you map the smaller shuttle outside the bigger one, do not put the smaller one's areas inside the bigger one's `shuttle_area`; instead, set `motherdock` on the smaller one to be the landmark tag for the landmark corresponding to being inside the bigger one.
 
