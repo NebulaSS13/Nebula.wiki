@@ -1,3 +1,4 @@
+# Code Tools
 You can use applications to work with the BYOND Language outside DreamMaker environment. Some of them support a language syntax extensions and build scripts.
 
 ## Source code editors 
@@ -57,3 +58,38 @@ Some useful extensions available for Visual Studio Code. There is two of them:
 * Gain valuable insights via powerful comparison commands.
 
 </details>
+
+***
+
+# Mapping Tools
+BYOND map editor is enough to perform map edits, but sometimes you need more to just edit. Some additional applications available specially for mapping.
+
+## 1. [StrongDMM](https://github.com/SpaiR/StrongDMM)
+StrongDMM is an alternative yet robust map editor for BYOND.
+
+It was built with idea to create a more flexible, fast and extensible tool, than BYOND built-in map editor. The editor has same features DM has, but provides much more and improves general map editing experience.
+
+Features:
+* TGM support with built in map merger (no need to use external scripts and pre-commit hooks).
+* Almost instant environment open.
+* Custom layers filter.
+* Built-in screenshot tool.
+* Smooth zoom-in/zoom-out.
+* Robust "Search&Replace".
+* Improved shortcuts.
+* Robust variables editor and variables preview.
+* Optional variables sanitizing.
+
+## 2. [FastDMM2](https://fastdmm2.ss13.io/)
+A highly robust map editor for BYOND that runs in your web browser, based on the original FastDMM.
+
+Features:
+* Multi-z support - draws lower z-levels below current z-level, allowing for easy alignment between z-levels
+* Ability to load maps directly off of GitHub
+* Specific display filters - show and hide specific objects
+* Ability to define behavior for map editor in code (see doc/fastdmm_prop.md)
+* Robust pipe placement - Place pipes easily (see doc/fastdmm_prop.md#pipe_group)
+* TGM support out-of-the-box
+
+
+For further instructions, you can visit links above to get additional info about installation and usage of given products.
