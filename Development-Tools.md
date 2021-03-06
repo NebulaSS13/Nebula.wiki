@@ -4,7 +4,7 @@ A page of useful development tools, which will be useful to work with any SS13-r
 You can use applications to work with the BYOND Language outside DreamMaker environment. Some of them support a language syntax extensions and build scripts.
 
 ## Source code editors 
-For example, you want to use non-dm editor. We recommend to pick one of two popular code editors which support extensions (or plugins) listed below.
+If you want to use non-dm editor, we recommend to pick one of two popular code editors which support extensions (or plugins) listed below.
 
 ### [Visual Studio Code](https://code.visualstudio.com/)
 Visual Studio Code is a freeware source-code editor made by Microsoft. Available on Windows, Linux and MacOS. Features include support for debugging, syntax highlighting, intelligent code completion, snippets, code refactoring, and embedded Git. You can change the theme, keyboard shortcuts, preferences, and install extensions that add additional functionality. 
