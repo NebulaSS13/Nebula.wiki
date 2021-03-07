@@ -1,1 +1,0 @@
-For further instructions, you can visit links above to get additional info about installation and usage of given products.
