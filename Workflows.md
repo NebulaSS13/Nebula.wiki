@@ -1,28 +1,27 @@
-Our repository support several workflows (for example, we use test workflow for unit testing in pull requests).
+The repository contains several workflows used to automate some specific tasks either by event (push) or on a schedule. For example, we use a test workflow for unit testing, which runs whenever a pull request is opened or updated.
 
-All workflow settings written in `.yml` files are stored in [.github/workflows](https://github.com/NebulaSS13/Nebula/blob/dev/.github/workflows), which work on GitHub Actions.
+All workflow settings are written in `.yml` files, and are are stored in [.github/workflows](https://github.com/NebulaSS13/Nebula/blob/dev/.github/workflows), which is a location used by Github to load and configure actions on the repository.
 
-#### _You should enable Actions in your repository settings in case if you want use workflows._
+#### _You must enable Actions in your repository settings if you wish workflows to run._
 
-Here is list of all workflows in repository and some description about what they are and how you can use it:
-
+Here is list of the workflows in the repository at time of writing, along with a description of their function and some instructions on how to configure them.
 ## 1. [test.yml](https://github.com/NebulaSS13/Nebula/blob/dev/.github/workflows/test.yml)
 ### Description:
-This workflow used to provide unit testing for maps, code quality and other checks in pull requests or separate commits in repository.
+This workflow runs on pull requests (opened or updated) and conducts CI and unit testing for each configure map. If enabled, this workflow _must_ pass for a PR to be mergable without admin overrides.
 
 ### Installation steps:
-Unlike other workflows, this one doesn't require additional setup steps and ready to work when you push changes to pull request in repository.
+This one doesn't require specific setup and should work as soon as workflows are enabled on the repository.
 
 ## 2. [make_changelogs.yml](https://github.com/NebulaSS13/Nebula/blob/dev/.github/workflows/make_changelogs.yml)
 ### Description: 
-This workflow used to create new `.yml` files with changelog entry from merged pull requests.
+This workflow creates a new `.yml` file in `html/changelogs` based on the body of a merged pull request. Refer to [the pull request template](https://github.com/NebulaSS13/Nebula/blob/dev/.github/PULL_REQUEST_TEMPLATE.md) for specific syntax.
 
 ### Installation steps:
 
 
 ## 3. [changelog_generation.yml](https://github.com/NebulaSS13/Nebula/blob/dev/.github/workflows/changelog_generation.yml)
 ### Description: 
-This workflow used to generate in-game changelog from `.yml` files from changelog folders.
+This workflow runs on a schedule, currently set to once a day, and will compile all `.yml` files in `html/changelogs` into a single HTML document that is shown to players when joining the server.
 
 ### Installation steps:
 
