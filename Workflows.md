@@ -25,7 +25,9 @@ Due to branch protection preventing automatic pushing of commits to the `dev` br
 - Create `BOT_TOKEN` containing the personal access token.
 - Optionally, create `WEBHOOK_URL` containing a Discord webhook endpoint to report CI failure when the `test` workflow runs.
 
-Here is list of the workflows in the repository at time of writing, along with a description of their function and some instructions on how to configure them.
+## Current workflows
+Here is list of the workflows in the repository at time of writing, along with a description of their function and some instructions on how to configure them. If you add a new workflow, please update this list.
+
 ### 1. [test.yml](https://github.com/NebulaSS13/Nebula/blob/dev/.github/workflows/test.yml)
 #### Description:
 This workflow runs on pull requests (opened or updated) and conducts CI and unit testing for each configure map. If enabled, this workflow _must_ pass for a PR to be mergable without admin overrides.
