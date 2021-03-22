@@ -4,6 +4,15 @@ All workflow settings are written in `.yml` files, and are are stored in [.githu
 
 #### _You must enable Actions in your repository settings if you wish workflows to run._
 
+## Enabling Actions
+- Log in as a repository administrator.
+- Navigate to `Settings` > `Actions` and tick `Allow all actions`.
+- Navigate to `Settings` > `Branches` > `Branch protection rules` and select `Add rule`.
+- Under `Branch name pattern`, enter `dev` or the name of your active branch.
+- Under `Protect matching branches`, tick `Require status checks to pass before merging`.
+- Under `Status checks found for this repository` tick `Code` and all checks beginning with `Maps`.
+- Save changes.
+
 Here is list of the workflows in the repository at time of writing, along with a description of their function and some instructions on how to configure them.
 ## 1. [test.yml](https://github.com/NebulaSS13/Nebula/blob/dev/.github/workflows/test.yml)
 ### Description:
