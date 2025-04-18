@@ -63,7 +63,7 @@ Next, if you wish a shuttle to be able to move to this landmark, you must place 
 ```
 /obj/effect/overmap/visitable/baz
 	initial_restricted_waypoints= list(
-		"shuttle_name" = list("unique_tag_1", ...),
+		/datum/shuttle/autodock/overmap/your_shuttle_type_here = list("unique_tag_1", ...),
 		...
 		)
 ```
